@@ -14,14 +14,14 @@
     "targetYear": 2026
   },
   "strategy_id": "year-decline-close-breakout",
-  "as_of_date": "2026-10-13",
-  "generated_at": "2026-10-13T00:00:00.000Z",
-  "source_hash": "762bacfb68674c03a83431fe7b3da06dd017a9a132e9db2d5e7aca96c967f841",
-  "source_code_count": 5562,
+  "as_of_date": "2026-12-08",
+  "generated_at": "2026-12-08T00:00:00.000Z",
+  "source_hash": "3487b1cabe84bb4aa5aaad6d2619c2ad5b7d7598917c9c78615e8b23e07bd2fe",
+  "source_code_count": 5567,
   "total_codes": 399,
   "excluded_counts": {
     "strategy_prefilter_not_matched": 5095,
-    "missing_yearly": 68
+    "missing_yearly": 73
   },
   "codes": [
     "000002",
@@ -5540,8 +5540,10 @@
       "301569",
       "301583",
       "301599",
+      "301639",
       "301655",
       "301660",
+      "301661",
       "301666",
       "301669",
       "301677",
@@ -5582,15 +5584,18 @@
       "688808",
       "688811",
       "688813",
+      "688815",
       "688816",
       "688818",
       "688820",
       "688825",
       "688826",
+      "688827",
       "688828",
       "688835",
       "688836",
-      "688837"
+      "688837",
+      "688845"
     ]
   }
 }
