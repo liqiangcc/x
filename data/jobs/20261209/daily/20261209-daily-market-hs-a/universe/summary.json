@@ -1,0 +1,13 @@
+{
+  "date": "20261209",
+  "market": "hs-a",
+  "source": "eastmoney_clist",
+  "generated_at": "2026-12-09T23:35:02.960Z",
+  "status": "completed",
+  "total_raw": 5567,
+  "total_stocks": 5567,
+  "total_codes": 5567,
+  "quote_available": 5223,
+  "quote_unavailable": 344,
+  "quote_unknown": 0
+}
